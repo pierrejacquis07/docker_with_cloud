@@ -1,4 +1,4 @@
 FROM httpd:alpine
-COPY index.html/usr/local/apache2/htdocs
+COPY index.html /usr/local/apache2/htdocs
 EXPOSE 80
-CMD ["httpd","-D","FOREGROUND"]
+CMD ["httpd","-D", "FOREGROUND"]
