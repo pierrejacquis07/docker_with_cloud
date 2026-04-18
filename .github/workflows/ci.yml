@@ -15,8 +15,8 @@ jobs:
      uses: docker/login-action@v2
      with:
        username: ${{secrets.DOCKER_USERNAME}}
-       passeword: ${{secrets.DOCKER_PASSWORD}}
+       password: ${{secrets.DOCKER_PASSWORD}}
    - name: Build Docker image
-     run: docker build -t josia/docker_with_cloud:latest .
+     run: docker build -t pierrejacquis07/docker_with_cloud:latest .
    - name: Push DDocker image
-     run: docker push josia/docker_with_cloud:latest
+     run: docker push pierrejacquis07/docker_with_cloud:latest
